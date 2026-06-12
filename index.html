@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caza Ofertas Mx | Especial Mundial 2026</title>
+    <!-- Tailwind CSS para diseño fluido, moderno y premium -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts para tipografía de alta legibilidad -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome para iconos de navegación y UI -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            green: '#006847', // Verde oficial México
+                            red: '#CE1126',   // Rojo oficial México
+                            gold: '#D4AF37',   // Dorado copa mundial de la FIFA
+                            darkBg: '#090D16', // Fondo oscuro profundo elegante
+                            cardBg: '#111827'  // Fondo de tarjetas premium
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Desplazamiento y barra de scroll elegante para la lista de categorías en móvil */
+        .custom-scrollbar::-webkit-scrollbar {
+            height: 5px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: 10px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 10px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-brand-darkBg text-gray-100 min-h-screen font-sans flex flex-col selection:bg-brand-green selection:text-white">
+
+    <!-- Topbar Promocional Estilizado con Referencia a Caza Ofertas Mx -->
+    <div class="bg-gradient-to-r from-brand-green via-black to-brand-red py-2.5 px-4 text-center text-[11px] font-extrabold uppercase tracking-widest text-white border-b border-brand-gold/10 flex justify-center items-center gap-2">
+        <i class="fa-solid fa-trophy text-brand-gold text-xs animate-bounce"></i>
+        <span>COPA MUNDIAL DE LA FIFA 2026™ | OFERTAS SELECCIONADAS</span>
+        <span class="hidden md:inline bg-white/20 px-2.5 py-0.5 rounded-full text-[9px] font-black">MÉXICO</span>
+    </div>
+
+    <!-- Navegación Principal Líquida y Limpia -->
+    <header class="sticky top-0 z-50 bg-brand-darkBg/95 backdrop-blur-md border-b border-gray-800/60 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 py-3.5 flex items-center justify-between gap-4">
+            <!-- Branding Premium -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 bg-brand-green rounded-xl flex items-center justify-center border border-brand-gold shadow-md shadow-brand-green/20 group-hover:scale-105 transition-transform duration-300">
+                    <i class="fa-solid fa-fire text-brand-gold text-lg"></i>
+                </div>
+                <div>
+                    <h1 class="text-lg font-black tracking-tight text-white flex items-center gap-1">
+                        Caza Ofertas <span class="text-brand-green">Mx</span>
+                    </h1>
+                    <p class="text-[9px] text-gray-400 font-bold tracking-widest uppercase">Especial Mundial 2026</p>
+                </div>
+            </a>
+
+            <!-- Acción de Compartir Directa -->
+            <div class="flex items-center">
+                <button onclick="copyChannelLink()" class="flex items-center gap-2 bg-gray-900/80 hover:bg-gray-800 text-xs font-bold px-4 py-2.5 rounded-xl border border-gray-800 hover:border-brand-green/40 transition-all duration-300 text-gray-300 hover:text-white">
+                    <i class="fa-solid fa-share-nodes text-brand-gold text-xs"></i>
+                    <span class="hidden sm:inline">Compartir Canal</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero / Banner Principal con excelente Balance Visual (No Amontonado) -->
+    <section class="relative overflow-hidden bg-gradient-to-b from-gray-950 to-brand-darkBg py-10 md:py-14 border-b border-gray-900">
+        <!-- Efecto de iluminación de fondo sutil para dar profundidad visual -->
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(0,104,71,0.12),transparent_40%)]"></div>
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_80%_80%,rgba(206,17,38,0.08),transparent_40%)]"></div>
+        
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 relative z-10 text-center">
+            <!-- Distintivo Elegante -->
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-green/10 text-brand-green text-[10px] font-bold uppercase tracking-wider mb-4 border border-brand-green/20">
+                <span class="w-1.5 h-1.5 bg-emerald-500 rounded-full animate-ping"></span> 
+                Envío Rápido e Inmediato
+            </span>
+            
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-white leading-tight tracking-tight mb-3">
+                ¡Equípate para la <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-green via-brand-gold to-brand-red">Fiebre Mundialista</span>!
+            </h2>
+            <p class="text-gray-400 text-xs sm:text-sm max-w-lg mx-auto mb-6 leading-relaxed">
+                Selección de accesorios y coleccionables en Mercado Libre, listos para apoyar a México en esta histórica Copa del Mundo.
+            </p>
+
+            <!-- Buscador Amplio y Cómodo -->
+            <div class="max-w-md mx-auto bg-gray-950 p-1 rounded-xl border border-gray-800 shadow-xl focus-within:border-brand-green/50 transition-colors mb-6">
+                <div class="relative flex items-center">
+                    <i class="fa-solid fa-magnifying-glass absolute left-4 text-gray-500 text-sm"></i>
+                    <input type="text" id="searchInput" oninput="filterProducts()" placeholder="Buscar termos, copas, banderas, jerseys..." class="w-full bg-transparent text-white pl-10 pr-4 py-2.5 rounded-lg focus:outline-none text-xs sm:text-sm placeholder-gray-500">
+                </div>
+            </div>
+
+            <!-- Categorías con Espacio de Respiración (Formato de píldora desahogada) -->
+            <div class="flex items-center justify-center gap-2 overflow-x-auto pb-2 pt-1 custom-scrollbar max-w-xl mx-auto">
+                <button onclick="setCategory('all')" id="btn-all" class="category-btn px-4 py-2 bg-brand-green text-white text-xs font-bold rounded-full whitespace-nowrap transition-all shadow-md shadow-brand-green/20 border border-transparent">
+                    🔥 Todos
+                </button>
+                <button onclick="setCategory('termos')" id="btn-termos" class="category-btn px-4 py-2 bg-gray-950 text-gray-400 hover:text-white text-xs font-bold rounded-full whitespace-nowrap transition-all border border-gray-800">
+                    🥤 Termos
+                </button>
+                <button onclick="setCategory('copas')" id="btn-copas" class="category-btn px-4 py-2 bg-gray-950 text-gray-400 hover:text-white text-xs font-bold rounded-full whitespace-nowrap transition-all border border-gray-800">
+                    🏆 Réplicas
+                </button>
+                <button onclick="setCategory('decoracion')" id="btn-decoracion" class="category-btn px-4 py-2 bg-gray-950 text-gray-400 hover:text-white text-xs font-bold rounded-full whitespace-nowrap transition-all border border-gray-800">
+                    🚩 Decoración
+                </button>
+                <button onclick="setCategory('animacion')" id="btn-animacion" class="category-btn px-4 py-2 bg-gray-950 text-gray-400 hover:text-white text-xs font-bold rounded-full whitespace-nowrap transition-all border border-gray-800">
+                    🇲🇽 Animación
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contenedor Principal de Productos con Separación Equilibrada -->
+    <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 w-full">
+        <!-- Grid de Tarjetas amplio y ordenado (Sin sensación de amontonamiento) -->
+        <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 md:gap-8">
+            <!-- Los productos se inyectan dinámicamente mediante JS -->
+        </div>
+
+        <!-- Mensaje de no resultados estilizado -->
+        <div id="no-results" class="hidden text-center py-16">
+            <div class="w-14 h-14 bg-gray-900 rounded-full flex items-center justify-center mx-auto mb-4 border border-gray-800">
+                <i class="fa-solid fa-circle-info text-xl text-gray-600"></i>
+            </div>
+            <h3 class="text-md font-bold text-white mb-1">No encontramos resultados</h3>
+            <p class="text-gray-500 text-xs max-w-xs mx-auto">Prueba con palabras como 'termo', 'copa' o 'bandera'.</p>
+        </div>
+    </main>
+
+    <!-- Notificaciones Flotantes Integradas -->
+    <div id="toast" class="fixed bottom-6 right-6 z-50 bg-gray-900 border border-brand-green/40 px-5 py-4 rounded-2xl shadow-2xl flex items-center gap-4 transform translate-y-24 opacity-0 pointer-events-none transition-all duration-300 max-w-sm">
+        <div class="w-9 h-9 rounded-xl bg-brand-green/20 flex items-center justify-center text-brand-green shrink-0">
+            <i class="fa-solid fa-circle-check text-lg"></i>
+        </div>
+        <div>
+            <p class="text-xs font-extrabold text-white" id="toast-title">¡Enlace Copiado!</p>
+            <p class="text-[10px] text-gray-400 mt-0.5" id="toast-desc">Compártelo en tus grupos de WhatsApp o Telegram.</p>
+        </div>
+    </div>
+
+    <!-- Footer Simple y de Alta Calidad -->
+    <footer class="bg-gray-950 border-t border-gray-950 py-10 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-brand-gold text-[10px] font-extrabold tracking-widest uppercase mb-3">Caza Ofertas Mx</p>
+            <p class="text-gray-600 text-[10px]">
+                &copy; 2026 Caza Ofertas Mx. No afiliado directamente con FIFA o Panini de forma oficial. Todos los logos y derechos corresponden a sus dueños.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Base de datos de productos limpia y mapeada de "Caza Ofertas Mx.txt"
+        const productsDatabase = [
+            {
+                id: 1,
+                title: "Kit Vuvuzela México Mundial 2026",
+                category: "animacion",
+                badge: "Más Vendido",
+                image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5Zdt0ohdXVonLvbYNtaGC0Fy06Tt5aLK-xnSaWfVo3VFTl1dpiwPKkxYUkwtvFm276oqU8Ym-_XUrIdm-BxkYQgAPJH37CIcyuAJfSt8WTJoh829AvN92GhTGyZHgTepzPXjgL3FIn8ql0XaDw1VkQmiM0Ozu13A1Kn3XB92POS-LlJ075whdp6M_axlx/s320/Kit_Mexico_Mundial_Vuvuzela_202606120211.jpeg",
+                link: "https://meli.la/25LTuw9"
+            },
+            {
+                id: 2,
+                title: "Termo FIFA 40oz Tumbler Térmico",
+                category: "termos",
+                badge: "Hot Deal",
+                image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiov2STHSwXa1qSW30SSHsTWyqweHKNbBF9PDfISOKaP_O-cDidZawj7qlhpOiH2jJFt8FFI1HGWRBfIijnAcXq4zOA2RVgrujyzFnXYoqfKnNj9xEsD05-K7BDstTaMCPmrDi_9rHBwA1nON65kJDikYeoxnAK6_PwM6hbM8witRzXP4btUVYHYY3eh4Wy/s320/Termo_Mundial_Fifa_40oz_Tumbler_202606120204.jpeg",
+                link: "https://meli.la/2fY45Jc"
+            },
+            {
+                id: 3,
+                title: "Termo Balón Mundial 2026 - Negro Mate",
+                category: "termos",
+                badge: "Premium",
+                image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDB7XKf7lIVKzYbzzKNWDva1l0MjB83oufkpVqzrr7Yyw7XSFQgtdZVIYWEVDuEujP9vuV0NmTTDHuDVZMtVq170O1ZRQMzorO27YroLwEt0WR5vgtBYeom06u7XVgyvcNen9w6Vi9MgG04qA75bbgq7mGIPUIgx5uGlylVaByEQywFcCoFZdUzjhEd91d/s320/Termo_Balon_Mundial_2026_Negro_202606120159.jpeg",
+                link: "https://meli.la/2acV7HB"
+            },
+            {
+                id: 4,
+                title: "Bufanda Oficial México Mundial 2026",
+                category: "animacion",
+                badge: "Coleccionable",
+                image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhP5lCql06oL0XbiL0vEI8z2710WjFGa4ZD9Ir-nlKKozVOtSGgCD7E4PrZ0qX7mAdGXLhLkvqtKEPlzmWXkNPfXUmHjlh5UMSmrmov_-81Z4Emw-bF69xrv4pGShPY3cvmwNibG58d-Qb4b_UWDRzF7-XE8-nYUROB0J7c4U5lrW8qpuHBK3WDoCB031Qf/s320/Bufanda_Mundial_2026_M%C3%A9xico_202606120149.jpeg",
+                link: "https://meli.la/2GjsXLt"
+            },
+            {
+                id: 5,
+                title: "Jersey Especial Colección Mundial 2026",
+                category: "animacion",
+                badge: "Especial",
+                image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhx6VTZCUJpJ0pcEgZeOtlk_87Xn-OCkGdYIT85RLERIhS9L77SmITx099WkssxRa67-oDIXN8fQlP4vu9maMQDCIW-8J4L9cn6D_9LZsL9pPRgLnVn20l3LZL78taERfZmvplpRdsFGl4HpA0v4I0konL7RgIp3uLTx0ywbWCjysZtj7r8OcqSoRvTOefT/s320/quiero_varias_imagnes_202606120141.jpeg",
+                link: "https://meli.la/13vzq2r"
+            },
+            {
+                id: 6,
+                title: "Kit de Banderas Mundiales de Fútbol",
+                category: "decoracion",
+                badge: "Decoración",
+                image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjiZzRTFVGWvW1405wguF2xrSjsieynVA9HDPuqZoLs8VwlUCinatsSuez_SUiHEygXTMeaDRqurepTWxwZl0PcczMZj8TDj4_N3s1h4SUnXKjEzD38D5PfYJ3u-OJGE-wyCW6uXSIx2sOjzwROsSezpfDyaE8GxKGnP2dzHreYPSVt2HVMeoQWhHB4-wxF/s320/Kit_Banderas_Mundo_Futbol_202606120121.jpeg",
+                link: "https://meli.la/1YV8cLZ"
+            },
+            {
+                id: 7,
+                title: "Pack de 10 Mini Trofeos de Fútbol",
+                category: "copas",
+                badge: "Pack Ahorro",
+                image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjoX4ZyM_9uXduUYk4PE2aHkaBmx5Hxbhf2tQXAQHByrKUm4cJ1MD8qS0Xw3tjRGjEKPFWpwY1Yw7s9IGABXYOPHTREQzYJXWdG5ccbFW7kXnW7GKy1N3hK2LqLWknHYdthqHNeJDrFkw9pGul9QtmGyF5o8_SBe8uQq5cnXPiVuHfBlOTqEGPI2mfbs8Sf/s320/10_Trofeos_F%C3%BAtbol_Metalizado_Pack_202606120105.jpeg",
+                link: "https://meli.la/1nzhLY4"
+            },
+            {
+                id: 8,
+                title: "Set de 4 Vasos Copa Mundial FIFA",
+                category: "termos",
+                badge: "Los Más Buscados",
+                image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkLlDA4MFZEOj3O9N_-6dEW49GVwnRwQ4sf7nJZp4vCqdKRht1u_th8crpX1uDoOvS8AnIFn-ny_IPXzPPajl6DuAPGwxmjH13r_ME08UlHXKA219xI23GMkopQiVzjpsFzj8Ke_xf-X9qngCWWVN3-zhwNgiR07L1I_WmgPXXiqBzGNYWdGtPTKLeR9IT/s320/4_Vasos_Copa_Mundial_FIFA_202606120051.jpeg",
+                link: "https://meli.la/2vvmERQ"
+            },
+            {
+                id: 9,
+                title: "Réplica de Resina Trofeo Copa del Mundo",
+                category: "copas",
+                badge: "Exclusivo",
+                image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBQIEQekEdBPlt4qEUonvZL0Lfgkcj8XvASM87kNd9xHt52a1HClMQVuzf4NEThrjzNntbju2sduQJnfdLpBLLPq0XqeLn9OVROxsJAxJddaPRohQkz62FHGiYRbVHx8vEbtKynyfVC7fXiPdQYtA8eRl_bJHIsgsbKYQ7GphDNxDJu7IlQJiKSABfU9pG/s320/Copa_Mundo_Trofeo_R%C3%A9plica_Resina_202606111853.jpeg",
+                link: "https://meli.la/2oJTEGi"
+            },
+            {
+                id: 10,
+                title: "Álbum Panini Mundial 2026 con Estampas",
+                category: "decoracion",
+                badge: "Oficial",
+                image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBiu5-MhW9hxMTmFNgADkQX8eJ96Saa-tqwWAemKwPilTQLfRjye7XFRsch_fZxdx34-joFzU6uxNLeNpmrLZyWdJ4nUM5RS89HNGOD5xYm2FdhQ0tZ1ZrStisCLlnqoHQjebO8qMNeF6TkwXkHoq1Jgai1_evocfsbKDQuC4UISbPfB8HTNhZOPi86oa_/s320/%C3%81lbum_Panini_2026_Mundial_Estampas_202606111824.jpeg",
+                link: "https://meli.la/2PqgTof"
+            }
+        ];
+
+        let currentCategory = 'all';
+
+        // Renderizado del catálogo de productos con diseño amplio (No amontonado)
+        function renderProducts(productsToRender) {
+            const grid = document.getElementById('products-grid');
+            const noResults = document.getElementById('no-results');
+            grid.innerHTML = '';
+
+            if (productsToRender.length === 0) {
+                noResults.classList.remove('hidden');
+                grid.classList.add('hidden');
+                return;
+            } else {
+                noResults.classList.add('hidden');
+                grid.classList.remove('hidden');
+            }
+
+            productsToRender.forEach(prod => {
+                const card = document.createElement('div');
+                // Estilo amplio de tarjeta: con bordes suaves, sombras y aire en el padding interior
+                card.className = "group bg-brand-cardBg rounded-2xl overflow-hidden border border-gray-800/80 hover:border-brand-green/45 transition-all duration-300 flex flex-col hover:shadow-xl hover:shadow-brand-green/5";
+                
+                // Determinando color distintivo de la etiqueta (badge)
+                let badgeColor = "bg-brand-green text-white";
+                if (prod.badge === "Hot Deal") badgeColor = "bg-brand-red text-white";
+                if (prod.badge === "Premium" || prod.badge === "Exclusivo") badgeColor = "bg-brand-gold text-gray-950";
+
+                card.innerHTML = `
+                    <!-- Contenedor de Imagen Amplio y con Sombra Interna -->
+                    <div class="relative overflow-hidden aspect-square bg-gray-950/40 flex items-center justify-center p-6 border-b border-gray-800/30">
+                        <span class="absolute top-4 left-4 z-10 text-[9px] uppercase font-extrabold tracking-widest px-2.5 py-1 rounded-md ${badgeColor} shadow-sm">
+                            ${prod.badge}
+                        </span>
+                        
+                        <!-- Imagen con enlace directo -->
+                        <a href="${prod.link}" target="_blank" rel="noopener noreferrer" class="w-full h-full flex items-center justify-center cursor-pointer">
+                            <img src="${prod.image}" alt="${prod.title}" 
+                                 onerror="this.src='https://placehold.co/320x320/090D16/FFFFFF?text=Mundial+2026'" 
+                                 class="max-w-full max-h-full object-contain rounded-lg group-hover:scale-105 transition-transform duration-500">
+                        </a>
+                    </div>
+                    
+                    <!-- Información del Producto (Con aire de espaciado) -->
+                    <div class="p-6 flex flex-col flex-grow">
+                        <!-- Título del producto con espacio suficiente para evitar encimamiento -->
+                        <a href="${prod.link}" target="_blank" rel="noopener noreferrer" class="block mb-6">
+                            <h3 class="text-sm font-bold text-gray-100 group-hover:text-brand-green transition-colors line-clamp-2 min-h-[40px] leading-snug">
+                                ${prod.title}
+                            </h3>
+                        </a>
+
+                        <!-- Botón de Acción Directo -->
+                        <a href="${prod.link}" target="_blank" rel="noopener noreferrer" 
+                           class="w-full py-3 bg-brand-green hover:bg-emerald-700 text-white font-extrabold text-xs uppercase tracking-widest rounded-xl transition-all duration-300 flex items-center justify-center gap-2 group-hover:shadow-lg group-hover:shadow-brand-green/20 mt-auto">
+                            <span>Ver Oferta</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[9px] text-brand-gold"></i>
+                        </a>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        // Filtro dinámico con buscador y categorías simultáneas
+        function filterProducts() {
+            const query = document.getElementById('searchInput').value.toLowerCase().trim();
+            
+            const filtered = productsDatabase.filter(prod => {
+                const matchesCategory = currentCategory === 'all' || prod.category === currentCategory;
+                const matchesSearch = prod.title.toLowerCase().includes(query);
+                return matchesCategory && matchesSearch;
+            });
+
+            renderProducts(filtered);
+        }
+
+        // Cambio de categoría visual y funcional
+        function setCategory(category) {
+            currentCategory = category;
+            
+            // Actualizar estilo inactivo de todos los botones
+            document.querySelectorAll('.category-btn').forEach(btn => {
+                btn.className = "category-btn px-4 py-2 bg-gray-950 text-gray-400 hover:text-white text-xs font-bold rounded-full whitespace-nowrap transition-all border border-gray-800";
+            });
+
+            // Destacar botón activo con verde oficial
+            const activeBtn = document.getElementById(`btn-${category}`);
+            if (activeBtn) {
+                activeBtn.className = "category-btn px-4 py-2 bg-brand-green text-white text-xs font-bold rounded-full whitespace-nowrap transition-all shadow-md shadow-brand-green/20 border border-transparent";
+            }
+
+            filterProducts();
+        }
+
+        // Notificación de UI moderna
+        function showToast(title, desc) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-title').textContent = title;
+            document.getElementById('toast-desc').textContent = desc;
+
+            toast.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
+            setTimeout(() => {
+                toast.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
+                toast.classList.remove('translate-y-0', 'opacity-100');
+            }, 3500);
+        }
+
+        // Compartir el enlace del canal/página de afiliados
+        function copyChannelLink() {
+            const currentUrl = window.location.href;
+            
+            // Copiado robusto compatible con iframes y móviles
+            const tempInput = document.createElement("input");
+            tempInput.value = currentUrl;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand("copy");
+            document.body.removeChild(tempInput);
+
+            showToast("¡Enlace Copiado!", "Compártelo en tu canal o grupos de Telegram y WhatsApp.");
+        }
+
+        // Carga inicial al inicializar el sitio
+        window.onload = function () {
+            renderProducts(productsDatabase);
+        };
+    </script>
+</body>
+</html>
