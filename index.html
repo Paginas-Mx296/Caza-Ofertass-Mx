@@ -1,389 +1,88 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Caza Ofertas Mx | Especial Mundial 2026</title>
-    <!-- Tailwind CSS para diseño fluido, moderno y premium -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts para tipografía de alta legibilidad -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <!-- FontAwesome para iconos de navegación y UI -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        brand: {
-                            green: '#006847', // Verde oficial México
-                            red: '#CE1126',   // Rojo oficial México
-                            gold: '#D4AF37',   // Dorado copa mundial de la FIFA
-                            darkBg: '#090D16', // Fondo oscuro profundo elegante
-                            cardBg: '#111827'  // Fondo de tarjetas premium
-                        }
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        /* Desplazamiento y barra de scroll elegante para la lista de categorías en móvil */
-        .custom-scrollbar::-webkit-scrollbar {
-            height: 5px;
-        }
-        .custom-scrollbar::-webkit-scrollbar-track {
-            background: rgba(255, 255, 255, 0.02);
-            border-radius: 10px;
-        }
-        .custom-scrollbar::-webkit-scrollbar-thumb {
-            background: rgba(255, 255, 255, 0.15);
-            border-radius: 10px;
-        }
-        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
-            background: rgba(255, 255, 255, 0.3);
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Descubre una selección de decoración navideña en Mercado Libre: árboles, luces, adornos, villas y coronas.">
+  <title>Navidad en casa | Caza Ofertass MX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#183b32;--deep:#123d32;--cream:#f7f4eb;--paper:#fffdf8;--gold:#d4ae72;--muted:#697b72;--line:#e5e9df;--red:#a84f42}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit}
+    .wrap{width:min(1180px,calc(100% - 64px));margin:auto}
+    .topline{background:#e4d5b8;color:#29483b;text-align:center;padding:9px 16px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+    header{background:var(--paper);border-bottom:1px solid rgba(24,59,50,.08)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+    .brand-mark{width:37px;height:37px;border:1px solid #bfa977;display:grid;place-items:center;border-radius:50%;font-family:"Playfair Display",serif;font-size:19px;color:#8a6e42}
+    .brand-text{font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase}.brand-text small{display:block;color:#89978d;font-size:9px;letter-spacing:.18em;margin-top:2px}
+    .navlinks{display:flex;align-items:center;gap:32px;font-size:13px;font-weight:600}.navlinks a{text-decoration:none}.navlinks a:hover{color:#a96547}.nav-cta{border:1px solid var(--ink);border-radius:100px;padding:11px 18px}
+    .hero{background:var(--deep);color:#fff;overflow:hidden;position:relative}
+    .hero:before{content:"";position:absolute;width:620px;height:620px;right:-280px;top:-240px;border:1px solid rgba(255,255,255,.09);border-radius:50%;box-shadow:0 0 0 80px rgba(255,255,255,.025),0 0 0 160px rgba(255,255,255,.02)}
+    .hero-inner{min-height:445px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:55px;padding-top:48px;padding-bottom:48px;position:relative}
+    .eyebrow{display:flex;align-items:center;gap:10px;color:#e5c998;text-transform:uppercase;font-size:10px;font-weight:700;letter-spacing:.2em}.eyebrow:before{content:"";width:30px;height:1px;background:currentColor}
+    h1,h2,h3{font-family:"Playfair Display",serif;font-weight:500;margin:0}
+    h1{font-size:clamp(46px,5.3vw,72px);line-height:1.05;letter-spacing:-.035em;margin:22px 0 18px}h1 em{font-weight:500;color:#e5c998}
+    .hero-copy{color:#d0dfd7;font-size:16px;line-height:1.75;max-width:480px;margin:0 0 27px}
+    .button{display:inline-flex;align-items:center;justify-content:center;gap:20px;background:#e7d2aa;color:#1c3e32;text-decoration:none;font-size:13px;font-weight:700;border-radius:4px;padding:16px 21px;transition:transform .2s,background .2s}.button:hover{background:#f0dfbf;transform:translateY(-2px)}
+    .hero-art{position:relative;min-height:350px;display:flex;justify-content:center;align-items:center}
+    .art-frame{width:min(340px,85%);height:350px;border-radius:180px 180px 12px 12px;background:#f7f4e9;overflow:hidden;position:relative;box-shadow:0 22px 50px rgba(0,0,0,.13)}
+    .art-frame img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;padding:20px}
+    .art-label{position:absolute;bottom:8px;left:-3px;background:var(--paper);color:var(--ink);padding:14px 17px;box-shadow:0 8px 30px #09291d2e;font-family:"Playfair Display",serif;font-size:14px;line-height:1.35}.art-label span{display:block;text-transform:uppercase;font:700 9px "DM Sans",sans-serif;letter-spacing:.16em;color:#9c8055;margin-bottom:5px}
+    .spark{position:absolute;color:#e5c998;font-size:27px}.spark.one{top:24px;left:12%}.spark.two{right:5%;bottom:45px;font-size:18px}
+    .intro{display:flex;align-items:end;justify-content:space-between;gap:24px;padding:66px 0 27px}.section-kicker{font-size:10px;font-weight:700;letter-spacing:.2em;color:#a67852;text-transform:uppercase;margin-bottom:11px}.intro h2{font-size:clamp(30px,3.2vw,43px);line-height:1.15;letter-spacing:-.025em}.intro p{max-width:335px;color:#718078;font-size:14px;line-height:1.65;margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .card{background:var(--paper);border:1px solid #e8e9e1;border-radius:8px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(26,55,44,.08)}
+    .card-img{height:215px;background:#f2f0e7;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}.card-img img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;padding:18px;transition:transform .3s}.card:hover img{transform:scale(1.04)}
+    .number{position:absolute;top:15px;left:16px;background:#fffdf8d9;color:#6c806f;border-radius:30px;padding:6px 10px;font-size:10px;font-weight:700;letter-spacing:.08em}
+    .card-content{padding:23px 23px 21px;display:flex;flex-direction:column;flex:1}.card h3{font-size:25px;line-height:1.2}.card p{font-size:13px;line-height:1.65;color:#718078;min-height:44px;margin:10px 0 20px}.card-link{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;text-decoration:none;background:var(--deep);color:#fff;border-radius:4px;padding:14px 15px;font-size:12px;font-weight:700;transition:background .2s}.card-link:hover{background:#245848}.card-link span{font-size:17px;transition:transform .2s}.card-link:hover span{transform:translateX(5px)}
+    .closing{background:#eaece0;margin-top:70px;padding:38px;border-radius:8px;display:flex;align-items:center;justify-content:space-between;gap:24px}.closing h2{font-size:27px}.closing p{color:#6e7e73;font-size:13px;line-height:1.6;margin:7px 0 0}.closing .button{background:var(--deep);color:#fff;white-space:nowrap}.closing .button:hover{background:#245848}
+    footer{margin-top:64px;border-top:1px solid #dfe3d9;padding:30px 0 38px}.footer-inner{display:flex;justify-content:space-between;gap:24px;color:#7c8a80;font-size:11px;line-height:1.7}.footer-inner strong{color:#355448;letter-spacing:.1em;text-transform:uppercase}.disclosure{max-width:600px;text-align:right}
+    a:focus-visible{outline:3px solid #bd8f4e;outline-offset:4px}
+    @media(max-width:800px){.hero-inner{grid-template-columns:1fr 0.7fr;gap:20px}.art-frame{height:300px}.hero-art{min-height:300px}.grid{grid-template-columns:repeat(2,1fr)}.navlinks{gap:15px}}
+    @media(max-width:600px){.wrap{width:min(100% - 36px,1180px)}.topline{font-size:9px}.nav{height:67px}.brand-text{font-size:11px}.brand-text small{font-size:8px}.navlinks>a:not(.nav-cta){display:none}.nav-cta{font-size:11px;padding:10px 13px}.hero-inner{display:flex;flex-direction:column;align-items:stretch;padding-top:42px;padding-bottom:35px;gap:24px}.hero-copy{font-size:14px;line-height:1.7}.hero-art{min-height:255px}.art-frame{height:255px;width:240px}.art-frame img{padding:14px}.art-label{left:3%;bottom:2px}.spark.one{left:10%}.spark.two{right:10%}h1{font-size:46px}.intro{padding:47px 0 23px;display:block}.intro p{margin-top:12px}.grid{grid-template-columns:1fr;gap:15px}.card-img{height:220px}.card-content{padding:20px}.card p{min-height:0}.closing{margin-top:45px;padding:26px;display:block}.closing h2{font-size:25px}.closing .button{margin-top:18px}.footer-inner{display:block}.disclosure{text-align:left;margin-top:14px}footer{margin-top:45px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
 </head>
-<body class="bg-brand-darkBg text-gray-100 min-h-screen font-sans flex flex-col selection:bg-brand-green selection:text-white">
-
-    <!-- Topbar Promocional Estilizado con Referencia a Caza Ofertas Mx -->
-    <div class="bg-gradient-to-r from-brand-green via-black to-brand-red py-2.5 px-4 text-center text-[11px] font-extrabold uppercase tracking-widest text-white border-b border-brand-gold/10 flex justify-center items-center gap-2">
-        <i class="fa-solid fa-trophy text-brand-gold text-xs animate-bounce"></i>
-        <span>COPA MUNDIAL DE LA FIFA 2026™ | OFERTAS SELECCIONADAS</span>
-        <span class="hidden md:inline bg-white/20 px-2.5 py-0.5 rounded-full text-[9px] font-black">MÉXICO</span>
+<body>
+  <div class="topline">Ideas para una Navidad llena de magia</div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#inicio" aria-label="Caza Ofertass MX, inicio"><span class="brand-mark">C</span><span class="brand-text">Caza Ofertass MX<small>Selección navideña</small></span></a>
+      <nav class="navlinks" aria-label="Navegación principal"><a href="#colecciones">Colecciones</a><a href="#aviso">Aviso de afiliados</a><a class="nav-cta" href="#colecciones">Explorar selección ↗</a></nav>
     </div>
-
-    <!-- Navegación Principal Líquida y Limpia -->
-    <header class="sticky top-0 z-50 bg-brand-darkBg/95 backdrop-blur-md border-b border-gray-800/60 transition-all duration-300">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 py-3.5 flex items-center justify-between gap-4">
-            <!-- Branding Premium -->
-            <a href="#" class="flex items-center gap-3 group">
-                <div class="w-10 h-10 bg-brand-green rounded-xl flex items-center justify-center border border-brand-gold shadow-md shadow-brand-green/20 group-hover:scale-105 transition-transform duration-300">
-                    <i class="fa-solid fa-fire text-brand-gold text-lg"></i>
-                </div>
-                <div>
-                    <h1 class="text-lg font-black tracking-tight text-white flex items-center gap-1">
-                        Caza Ofertas <span class="text-brand-green">Mx</span>
-                    </h1>
-                    <p class="text-[9px] text-gray-400 font-bold tracking-widest uppercase">Especial Mundial 2026</p>
-                </div>
-            </a>
-
-            <!-- Acción de Compartir Directa -->
-            <div class="flex items-center">
-                <button onclick="copyChannelLink()" class="flex items-center gap-2 bg-gray-900/80 hover:bg-gray-800 text-xs font-bold px-4 py-2.5 rounded-xl border border-gray-800 hover:border-brand-green/40 transition-all duration-300 text-gray-300 hover:text-white">
-                    <i class="fa-solid fa-share-nodes text-brand-gold text-xs"></i>
-                    <span class="hidden sm:inline">Compartir Canal</span>
-                </button>
-            </div>
-        </div>
-    </header>
-
-    <!-- Hero / Banner Principal con excelente Balance Visual (No Amontonado) -->
-    <section class="relative overflow-hidden bg-gradient-to-b from-gray-950 to-brand-darkBg py-10 md:py-14 border-b border-gray-900">
-        <!-- Efecto de iluminación de fondo sutil para dar profundidad visual -->
-        <div class="absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(0,104,71,0.12),transparent_40%)]"></div>
-        <div class="absolute inset-0 bg-[radial-gradient(circle_at_80%_80%,rgba(206,17,38,0.08),transparent_40%)]"></div>
-        
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 relative z-10 text-center">
-            <!-- Distintivo Elegante -->
-            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-green/10 text-brand-green text-[10px] font-bold uppercase tracking-wider mb-4 border border-brand-green/20">
-                <span class="w-1.5 h-1.5 bg-emerald-500 rounded-full animate-ping"></span> 
-                Envío Rápido e Inmediato
-            </span>
-            
-            <h2 class="text-3xl sm:text-4xl font-extrabold text-white leading-tight tracking-tight mb-3">
-                ¡Equípate para la <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-green via-brand-gold to-brand-red">Fiebre Mundialista</span>!
-            </h2>
-            <p class="text-gray-400 text-xs sm:text-sm max-w-lg mx-auto mb-6 leading-relaxed">
-                Selección de accesorios y coleccionables en Mercado Libre, listos para apoyar a México en esta histórica Copa del Mundo.
-            </p>
-
-            <!-- Buscador Amplio y Cómodo -->
-            <div class="max-w-md mx-auto bg-gray-950 p-1 rounded-xl border border-gray-800 shadow-xl focus-within:border-brand-green/50 transition-colors mb-6">
-                <div class="relative flex items-center">
-                    <i class="fa-solid fa-magnifying-glass absolute left-4 text-gray-500 text-sm"></i>
-                    <input type="text" id="searchInput" oninput="filterProducts()" placeholder="Buscar termos, copas, banderas, jerseys..." class="w-full bg-transparent text-white pl-10 pr-4 py-2.5 rounded-lg focus:outline-none text-xs sm:text-sm placeholder-gray-500">
-                </div>
-            </div>
-
-            <!-- Categorías con Espacio de Respiración (Formato de píldora desahogada) -->
-            <div class="flex items-center justify-center gap-2 overflow-x-auto pb-2 pt-1 custom-scrollbar max-w-xl mx-auto">
-                <button onclick="setCategory('all')" id="btn-all" class="category-btn px-4 py-2 bg-brand-green text-white text-xs font-bold rounded-full whitespace-nowrap transition-all shadow-md shadow-brand-green/20 border border-transparent">
-                    🔥 Todos
-                </button>
-                <button onclick="setCategory('termos')" id="btn-termos" class="category-btn px-4 py-2 bg-gray-950 text-gray-400 hover:text-white text-xs font-bold rounded-full whitespace-nowrap transition-all border border-gray-800">
-                    🥤 Termos
-                </button>
-                <button onclick="setCategory('copas')" id="btn-copas" class="category-btn px-4 py-2 bg-gray-950 text-gray-400 hover:text-white text-xs font-bold rounded-full whitespace-nowrap transition-all border border-gray-800">
-                    🏆 Réplicas
-                </button>
-                <button onclick="setCategory('decoracion')" id="btn-decoracion" class="category-btn px-4 py-2 bg-gray-950 text-gray-400 hover:text-white text-xs font-bold rounded-full whitespace-nowrap transition-all border border-gray-800">
-                    🚩 Decoración
-                </button>
-                <button onclick="setCategory('animacion')" id="btn-animacion" class="category-btn px-4 py-2 bg-gray-950 text-gray-400 hover:text-white text-xs font-bold rounded-full whitespace-nowrap transition-all border border-gray-800">
-                    🇲🇽 Animación
-                </button>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contenedor Principal de Productos con Separación Equilibrada -->
-    <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 w-full">
-        <!-- Grid de Tarjetas amplio y ordenado (Sin sensación de amontonamiento) -->
-        <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 md:gap-8">
-            <!-- Los productos se inyectan dinámicamente mediante JS -->
-        </div>
-
-        <!-- Mensaje de no resultados estilizado -->
-        <div id="no-results" class="hidden text-center py-16">
-            <div class="w-14 h-14 bg-gray-900 rounded-full flex items-center justify-center mx-auto mb-4 border border-gray-800">
-                <i class="fa-solid fa-circle-info text-xl text-gray-600"></i>
-            </div>
-            <h3 class="text-md font-bold text-white mb-1">No encontramos resultados</h3>
-            <p class="text-gray-500 text-xs max-w-xs mx-auto">Prueba con palabras como 'termo', 'copa' o 'bandera'.</p>
-        </div>
-    </main>
-
-    <!-- Notificaciones Flotantes Integradas -->
-    <div id="toast" class="fixed bottom-6 right-6 z-50 bg-gray-900 border border-brand-green/40 px-5 py-4 rounded-2xl shadow-2xl flex items-center gap-4 transform translate-y-24 opacity-0 pointer-events-none transition-all duration-300 max-w-sm">
-        <div class="w-9 h-9 rounded-xl bg-brand-green/20 flex items-center justify-center text-brand-green shrink-0">
-            <i class="fa-solid fa-circle-check text-lg"></i>
-        </div>
+  </header>
+  <main id="inicio">
+    <section class="hero">
+      <div class="wrap hero-inner">
         <div>
-            <p class="text-xs font-extrabold text-white" id="toast-title">¡Enlace Copiado!</p>
-            <p class="text-[10px] text-gray-400 mt-0.5" id="toast-desc">Compártelo en tus grupos de WhatsApp o Telegram.</p>
+          <div class="eyebrow">Una Navidad para recordar</div>
+          <h1>La magia empieza <em>en casa.</em></h1>
+          <p class="hero-copy">Inspírate y descubre detalles especiales para llenar cada rincón de espíritu navideño.</p>
+          <a class="button" href="#colecciones">Descubrir colecciones <span aria-hidden="true">↗</span></a>
         </div>
-    </div>
-
-    <!-- Footer Simple y de Alta Calidad -->
-    <footer class="bg-gray-950 border-t border-gray-950 py-10 mt-auto">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <p class="text-brand-gold text-[10px] font-extrabold tracking-widest uppercase mb-3">Caza Ofertas Mx</p>
-            <p class="text-gray-600 text-[10px]">
-                &copy; 2026 Caza Ofertas Mx. No afiliado directamente con FIFA o Panini de forma oficial. Todos los logos y derechos corresponden a sus dueños.
-            </p>
+        <div class="hero-art" aria-hidden="true">
+          <span class="spark one">✧</span><div class="art-frame"><img src="https://http2.mlstatic.com/D_Q_NP_2X_891664-MLA120348207419_102026-AB.webp" alt=""></div><div class="art-label"><span>Especial de temporada</span>Un hogar lleno de magia</div><span class="spark two">✦</span>
         </div>
-    </footer>
-
-    <script>
-        // Base de datos de productos limpia y mapeada de "Caza Ofertas Mx.txt"
-        const productsDatabase = [
-            {
-                id: 1,
-                title: "Kit Vuvuzela México Mundial 2026",
-                category: "animacion",
-                badge: "Más Vendido",
-                image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5Zdt0ohdXVonLvbYNtaGC0Fy06Tt5aLK-xnSaWfVo3VFTl1dpiwPKkxYUkwtvFm276oqU8Ym-_XUrIdm-BxkYQgAPJH37CIcyuAJfSt8WTJoh829AvN92GhTGyZHgTepzPXjgL3FIn8ql0XaDw1VkQmiM0Ozu13A1Kn3XB92POS-LlJ075whdp6M_axlx/s320/Kit_Mexico_Mundial_Vuvuzela_202606120211.jpeg",
-                link: "https://meli.la/25LTuw9"
-            },
-            {
-                id: 2,
-                title: "Termo FIFA 40oz Tumbler Térmico",
-                category: "termos",
-                badge: "Hot Deal",
-                image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiov2STHSwXa1qSW30SSHsTWyqweHKNbBF9PDfISOKaP_O-cDidZawj7qlhpOiH2jJFt8FFI1HGWRBfIijnAcXq4zOA2RVgrujyzFnXYoqfKnNj9xEsD05-K7BDstTaMCPmrDi_9rHBwA1nON65kJDikYeoxnAK6_PwM6hbM8witRzXP4btUVYHYY3eh4Wy/s320/Termo_Mundial_Fifa_40oz_Tumbler_202606120204.jpeg",
-                link: "https://meli.la/2fY45Jc"
-            },
-            {
-                id: 3,
-                title: "Termo Balón Mundial 2026 - Negro Mate",
-                category: "termos",
-                badge: "Premium",
-                image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDB7XKf7lIVKzYbzzKNWDva1l0MjB83oufkpVqzrr7Yyw7XSFQgtdZVIYWEVDuEujP9vuV0NmTTDHuDVZMtVq170O1ZRQMzorO27YroLwEt0WR5vgtBYeom06u7XVgyvcNen9w6Vi9MgG04qA75bbgq7mGIPUIgx5uGlylVaByEQywFcCoFZdUzjhEd91d/s320/Termo_Balon_Mundial_2026_Negro_202606120159.jpeg",
-                link: "https://meli.la/2acV7HB"
-            },
-            {
-                id: 4,
-                title: "Bufanda Oficial México Mundial 2026",
-                category: "animacion",
-                badge: "Coleccionable",
-                image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhP5lCql06oL0XbiL0vEI8z2710WjFGa4ZD9Ir-nlKKozVOtSGgCD7E4PrZ0qX7mAdGXLhLkvqtKEPlzmWXkNPfXUmHjlh5UMSmrmov_-81Z4Emw-bF69xrv4pGShPY3cvmwNibG58d-Qb4b_UWDRzF7-XE8-nYUROB0J7c4U5lrW8qpuHBK3WDoCB031Qf/s320/Bufanda_Mundial_2026_M%C3%A9xico_202606120149.jpeg",
-                link: "https://meli.la/2GjsXLt"
-            },
-            {
-                id: 5,
-                title: "Jersey Especial Colección Mundial 2026",
-                category: "animacion",
-                badge: "Especial",
-                image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhx6VTZCUJpJ0pcEgZeOtlk_87Xn-OCkGdYIT85RLERIhS9L77SmITx099WkssxRa67-oDIXN8fQlP4vu9maMQDCIW-8J4L9cn6D_9LZsL9pPRgLnVn20l3LZL78taERfZmvplpRdsFGl4HpA0v4I0konL7RgIp3uLTx0ywbWCjysZtj7r8OcqSoRvTOefT/s320/quiero_varias_imagnes_202606120141.jpeg",
-                link: "https://meli.la/13vzq2r"
-            },
-            {
-                id: 6,
-                title: "Kit de Banderas Mundiales de Fútbol",
-                category: "decoracion",
-                badge: "Decoración",
-                image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjiZzRTFVGWvW1405wguF2xrSjsieynVA9HDPuqZoLs8VwlUCinatsSuez_SUiHEygXTMeaDRqurepTWxwZl0PcczMZj8TDj4_N3s1h4SUnXKjEzD38D5PfYJ3u-OJGE-wyCW6uXSIx2sOjzwROsSezpfDyaE8GxKGnP2dzHreYPSVt2HVMeoQWhHB4-wxF/s320/Kit_Banderas_Mundo_Futbol_202606120121.jpeg",
-                link: "https://meli.la/1YV8cLZ"
-            },
-            {
-                id: 7,
-                title: "Pack de 10 Mini Trofeos de Fútbol",
-                category: "copas",
-                badge: "Pack Ahorro",
-                image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjoX4ZyM_9uXduUYk4PE2aHkaBmx5Hxbhf2tQXAQHByrKUm4cJ1MD8qS0Xw3tjRGjEKPFWpwY1Yw7s9IGABXYOPHTREQzYJXWdG5ccbFW7kXnW7GKy1N3hK2LqLWknHYdthqHNeJDrFkw9pGul9QtmGyF5o8_SBe8uQq5cnXPiVuHfBlOTqEGPI2mfbs8Sf/s320/10_Trofeos_F%C3%BAtbol_Metalizado_Pack_202606120105.jpeg",
-                link: "https://meli.la/1nzhLY4"
-            },
-            {
-                id: 8,
-                title: "Set de 4 Vasos Copa Mundial FIFA",
-                category: "termos",
-                badge: "Los Más Buscados",
-                image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkLlDA4MFZEOj3O9N_-6dEW49GVwnRwQ4sf7nJZp4vCqdKRht1u_th8crpX1uDoOvS8AnIFn-ny_IPXzPPajl6DuAPGwxmjH13r_ME08UlHXKA219xI23GMkopQiVzjpsFzj8Ke_xf-X9qngCWWVN3-zhwNgiR07L1I_WmgPXXiqBzGNYWdGtPTKLeR9IT/s320/4_Vasos_Copa_Mundial_FIFA_202606120051.jpeg",
-                link: "https://meli.la/2vvmERQ"
-            },
-            {
-                id: 9,
-                title: "Réplica de Resina Trofeo Copa del Mundo",
-                category: "copas",
-                badge: "Exclusivo",
-                image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBQIEQekEdBPlt4qEUonvZL0Lfgkcj8XvASM87kNd9xHt52a1HClMQVuzf4NEThrjzNntbju2sduQJnfdLpBLLPq0XqeLn9OVROxsJAxJddaPRohQkz62FHGiYRbVHx8vEbtKynyfVC7fXiPdQYtA8eRl_bJHIsgsbKYQ7GphDNxDJu7IlQJiKSABfU9pG/s320/Copa_Mundo_Trofeo_R%C3%A9plica_Resina_202606111853.jpeg",
-                link: "https://meli.la/2oJTEGi"
-            },
-            {
-                id: 10,
-                title: "Álbum Panini Mundial 2026 con Estampas",
-                category: "decoracion",
-                badge: "Oficial",
-                image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBiu5-MhW9hxMTmFNgADkQX8eJ96Saa-tqwWAemKwPilTQLfRjye7XFRsch_fZxdx34-joFzU6uxNLeNpmrLZyWdJ4nUM5RS89HNGOD5xYm2FdhQ0tZ1ZrStisCLlnqoHQjebO8qMNeF6TkwXkHoq1Jgai1_evocfsbKDQuC4UISbPfB8HTNhZOPi86oa_/s320/%C3%81lbum_Panini_2026_Mundial_Estampas_202606111824.jpeg",
-                link: "https://meli.la/2PqgTof"
-            }
-        ];
-
-        let currentCategory = 'all';
-
-        // Renderizado del catálogo de productos con diseño amplio (No amontonado)
-        function renderProducts(productsToRender) {
-            const grid = document.getElementById('products-grid');
-            const noResults = document.getElementById('no-results');
-            grid.innerHTML = '';
-
-            if (productsToRender.length === 0) {
-                noResults.classList.remove('hidden');
-                grid.classList.add('hidden');
-                return;
-            } else {
-                noResults.classList.add('hidden');
-                grid.classList.remove('hidden');
-            }
-
-            productsToRender.forEach(prod => {
-                const card = document.createElement('div');
-                // Estilo amplio de tarjeta: con bordes suaves, sombras y aire en el padding interior
-                card.className = "group bg-brand-cardBg rounded-2xl overflow-hidden border border-gray-800/80 hover:border-brand-green/45 transition-all duration-300 flex flex-col hover:shadow-xl hover:shadow-brand-green/5";
-                
-                // Determinando color distintivo de la etiqueta (badge)
-                let badgeColor = "bg-brand-green text-white";
-                if (prod.badge === "Hot Deal") badgeColor = "bg-brand-red text-white";
-                if (prod.badge === "Premium" || prod.badge === "Exclusivo") badgeColor = "bg-brand-gold text-gray-950";
-
-                card.innerHTML = `
-                    <!-- Contenedor de Imagen Amplio y con Sombra Interna -->
-                    <div class="relative overflow-hidden aspect-square bg-gray-950/40 flex items-center justify-center p-6 border-b border-gray-800/30">
-                        <span class="absolute top-4 left-4 z-10 text-[9px] uppercase font-extrabold tracking-widest px-2.5 py-1 rounded-md ${badgeColor} shadow-sm">
-                            ${prod.badge}
-                        </span>
-                        
-                        <!-- Imagen con enlace directo -->
-                        <a href="${prod.link}" target="_blank" rel="noopener noreferrer" class="w-full h-full flex items-center justify-center cursor-pointer">
-                            <img src="${prod.image}" alt="${prod.title}" 
-                                 onerror="this.src='https://placehold.co/320x320/090D16/FFFFFF?text=Mundial+2026'" 
-                                 class="max-w-full max-h-full object-contain rounded-lg group-hover:scale-105 transition-transform duration-500">
-                        </a>
-                    </div>
-                    
-                    <!-- Información del Producto (Con aire de espaciado) -->
-                    <div class="p-6 flex flex-col flex-grow">
-                        <!-- Título del producto con espacio suficiente para evitar encimamiento -->
-                        <a href="${prod.link}" target="_blank" rel="noopener noreferrer" class="block mb-6">
-                            <h3 class="text-sm font-bold text-gray-100 group-hover:text-brand-green transition-colors line-clamp-2 min-h-[40px] leading-snug">
-                                ${prod.title}
-                            </h3>
-                        </a>
-
-                        <!-- Botón de Acción Directo -->
-                        <a href="${prod.link}" target="_blank" rel="noopener noreferrer" 
-                           class="w-full py-3 bg-brand-green hover:bg-emerald-700 text-white font-extrabold text-xs uppercase tracking-widest rounded-xl transition-all duration-300 flex items-center justify-center gap-2 group-hover:shadow-lg group-hover:shadow-brand-green/20 mt-auto">
-                            <span>Ver Oferta</span>
-                            <i class="fa-solid fa-arrow-up-right-from-square text-[9px] text-brand-gold"></i>
-                        </a>
-                    </div>
-                `;
-                grid.appendChild(card);
-            });
-        }
-
-        // Filtro dinámico con buscador y categorías simultáneas
-        function filterProducts() {
-            const query = document.getElementById('searchInput').value.toLowerCase().trim();
-            
-            const filtered = productsDatabase.filter(prod => {
-                const matchesCategory = currentCategory === 'all' || prod.category === currentCategory;
-                const matchesSearch = prod.title.toLowerCase().includes(query);
-                return matchesCategory && matchesSearch;
-            });
-
-            renderProducts(filtered);
-        }
-
-        // Cambio de categoría visual y funcional
-        function setCategory(category) {
-            currentCategory = category;
-            
-            // Actualizar estilo inactivo de todos los botones
-            document.querySelectorAll('.category-btn').forEach(btn => {
-                btn.className = "category-btn px-4 py-2 bg-gray-950 text-gray-400 hover:text-white text-xs font-bold rounded-full whitespace-nowrap transition-all border border-gray-800";
-            });
-
-            // Destacar botón activo con verde oficial
-            const activeBtn = document.getElementById(`btn-${category}`);
-            if (activeBtn) {
-                activeBtn.className = "category-btn px-4 py-2 bg-brand-green text-white text-xs font-bold rounded-full whitespace-nowrap transition-all shadow-md shadow-brand-green/20 border border-transparent";
-            }
-
-            filterProducts();
-        }
-
-        // Notificación de UI moderna
-        function showToast(title, desc) {
-            const toast = document.getElementById('toast');
-            document.getElementById('toast-title').textContent = title;
-            document.getElementById('toast-desc').textContent = desc;
-
-            toast.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
-            toast.classList.add('translate-y-0', 'opacity-100');
-
-            setTimeout(() => {
-                toast.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
-                toast.classList.remove('translate-y-0', 'opacity-100');
-            }, 3500);
-        }
-
-        // Compartir el enlace del canal/página de afiliados
-        function copyChannelLink() {
-            const currentUrl = window.location.href;
-            
-            // Copiado robusto compatible con iframes y móviles
-            const tempInput = document.createElement("input");
-            tempInput.value = currentUrl;
-            document.body.appendChild(tempInput);
-            tempInput.select();
-            document.execCommand("copy");
-            document.body.removeChild(tempInput);
-
-            showToast("¡Enlace Copiado!", "Compártelo en tu canal o grupos de Telegram y WhatsApp.");
-        }
-
-        // Carga inicial al inicializar el sitio
-        window.onload = function () {
-            renderProducts(productsDatabase);
-        };
-    </script>
+      </div>
+    </section>
+    <section class="wrap" id="colecciones">
+      <div class="intro"><div><div class="section-kicker">Nuestra selección</div><h2>Encuentra tu toque navideño</h2></div><p>Cinco colecciones para hacer de tu hogar el escenario perfecto para celebrar.</p></div>
+      <div class="grid">
+        <article class="card"><div class="card-img"><span class="number">01 / ADORNOS</span><img src="https://http2.mlstatic.com/D_Q_NP_2X_775935-CBT79938254552_102024-AB.webp" alt="Esferas decorativas para árbol de Navidad" loading="lazy"></div><div class="card-content"><h3>Adornos navideños</h3><p>Pequeños detalles que llenan de alegría cada espacio.</p><a class="card-link" href="https://meli.la/1pJb2fo" target="_blank" rel="sponsored noopener noreferrer" aria-label="Ver colección de adornos navideños en Mercado Libre, abre otra pestaña">Ver colección en Mercado Libre <span aria-hidden="true">↗</span></a></div></article>
+        <article class="card"><div class="card-img"><span class="number">02 / LUCES</span><img src="https://http2.mlstatic.com/D_Q_NP_2X_843498-MLA98133452723_112025-AB.webp" alt="Serie de luces navideñas multicolor" loading="lazy"></div><div class="card-content"><h3>Luces navideñas</h3><p>Ilumina tus rincones con series y guirnaldas llenas de encanto.</p><a class="card-link" href="https://meli.la/28EjAw7" target="_blank" rel="sponsored noopener noreferrer" aria-label="Ver colección de luces navideñas en Mercado Libre, abre otra pestaña">Ver colección en Mercado Libre <span aria-hidden="true">↗</span></a></div></article>
+        <article class="card"><div class="card-img"><span class="number">03 / VILLAS</span><img src="https://http2.mlstatic.com/D_Q_NP_2X_676809-MLM116459936819_082026-AB.webp" alt="Villa navideña decorativa" loading="lazy"></div><div class="card-content"><h3>Villas navideñas</h3><p>Escenas y casitas para crear un pequeño mundo de Navidad.</p><a class="card-link" href="https://meli.la/2XZnPKd" target="_blank" rel="sponsored noopener noreferrer" aria-label="Ver colección de villas navideñas en Mercado Libre, abre otra pestaña">Ver colección en Mercado Libre <span aria-hidden="true">↗</span></a></div></article>
+        <article class="card"><div class="card-img"><span class="number">04 / CORONAS</span><img src="https://http2.mlstatic.com/D_Q_NP_2X_732592-MLA120219897624_112026-AB.webp" alt="Corona navideña con detalles rojos" loading="lazy"></div><div class="card-content"><h3>Coronas navideñas</h3><p>Una bienvenida festiva que comienza desde la puerta.</p><a class="card-link" href="https://meli.la/1si82yD" target="_blank" rel="sponsored noopener noreferrer" aria-label="Ver colección de coronas navideñas en Mercado Libre, abre otra pestaña">Ver colección en Mercado Libre <span aria-hidden="true">↗</span></a></div></article>
+        <article class="card"><div class="card-img"><span class="number">05 / ÁRBOLES</span><img src="https://http2.mlstatic.com/D_Q_NP_2X_825218-CBT119394013358_112026-AB.webp" alt="Árbol de Navidad artificial verde" loading="lazy"></div><div class="card-content"><h3>Árboles de Navidad</h3><p>El protagonista de la temporada, para decorar a tu estilo.</p><a class="card-link" href="https://meli.la/2XPdf6c" target="_blank" rel="sponsored noopener noreferrer" aria-label="Ver colección de árboles de Navidad en Mercado Libre, abre otra pestaña">Ver colección en Mercado Libre <span aria-hidden="true">↗</span></a></div></article>
+      </div>
+      <div class="closing"><div><div class="section-kicker">Celebra a tu manera</div><h2>Haz espacio para la magia.</h2><p>Explora las colecciones y encuentra tus favoritos en Mercado Libre.</p></div><a class="button" href="#colecciones">Ver las colecciones <span aria-hidden="true">↑</span></a></div>
+    </section>
+  </main>
+  <footer id="aviso"><div class="wrap footer-inner"><div><strong>Caza Ofertass MX</strong><br>Inspiración para celebrar en casa.</div><div class="disclosure">Aviso: esta página contiene enlaces de afiliado. Podemos recibir una comisión por compras realizadas a través de ellos, sin costo adicional para ti. Precios y disponibilidad se consultan en Mercado Libre.</div></div></footer>
 </body>
 </html>
